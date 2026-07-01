@@ -1,0 +1,38 @@
+# Ignore everything by default
+*
+
+# But keep this file
+!.gitignore
+
+# Track themes folder
+!themes/
+themes/*
+
+# Track Lumora theme only
+!themes/lumora/
+!themes/lumora/**
+
+# Track plugins folder
+!plugins/
+plugins/*
+
+# Track Lumora Blocks only
+!plugins/lumora-blocks/
+!plugins/lumora-blocks/**
+
+# Ignore macOS
+**/.DS_Store
+
+# Ignore editor settings
+.vscode/
+.idea/
+
+# Ignore node dependencies
+**/node_modules/
+
+# Ignore build outputs (we'll decide later whether to commit them)
+**/dist/
+**/build/
+
+# Ignore log files
+*.log

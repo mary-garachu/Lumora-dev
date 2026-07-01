@@ -1,0 +1,22 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.lumora-header {
+  padding: 20px 0;
+}
+
+.lumora-footer {
+  padding: 40px 0;
+}

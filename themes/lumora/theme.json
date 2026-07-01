@@ -1,0 +1,108 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+
+    "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ],
+
+    "color": {
+      "palette": [
+        {
+          "name": "Primary",
+          "slug": "primary",
+          "color": "#6D5EF8"
+        },
+        {
+          "name": "Primary Light",
+          "slug": "primary-light",
+          "color": "#8B7CFF"
+        },
+        {
+          "name": "Background",
+          "slug": "background",
+          "color": "#FFFFFF"
+        },
+        {
+          "name": "Surface",
+          "slug": "surface",
+          "color": "#F7F8FC"
+        },
+        {
+          "name": "Text",
+          "slug": "text",
+          "color": "#111827"
+        },
+        {
+          "name": "Muted Text",
+          "slug": "text-muted",
+          "color": "#6B7280"
+        }
+      ]
+    },
+
+     "typography": {
+      "fontFamilies": [
+        {
+          "name": "System",
+          "slug": "system",
+          "fontFamily": "system-ui, sans-serif"
+        }
+      ],
+
+      "fontSizes": [
+        {
+          "name": "Small",
+          "slug": "sm",
+          "size": "14px"
+        },
+        {
+          "name": "Base",
+          "slug": "base",
+          "size": "16px"
+        },
+        {
+          "name": "Medium",
+          "slug": "md",
+          "size": "18px"
+        },
+        {
+          "name": "Large",
+          "slug": "lg",
+          "size": "24px"
+        },
+        {
+          "name": "XL",
+          "slug": "xl",
+          "size": "32px"
+        },
+        {
+          "name": "2XL",
+          "slug": "2xl",
+          "size": "40px"
+        },
+        {
+          "name": "3XL",
+          "slug": "3xl",
+          "size": "56px"
+        }
+      ]
+    },
+    
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1200px"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+.wp-block-lumora-section {
+	padding: 80px 24px;
+
+	&.lumora-section--light {
+		background: white;
+	}
+
+	&.lumora-section--neutral {
+		background: #f6f7f9;
+	}
+
+	&.lumora-section--dark {
+		background: #111827;
+		color: white;
+	}
+
+	&.lumora-section--brand {
+		background: #0f766e;
+		color: white;
+	}
+}
+
+.lumora-section__inner {
+	max-width: 1200px;
+	margin: 0 auto;
+}

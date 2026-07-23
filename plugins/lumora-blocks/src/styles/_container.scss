@@ -1,0 +1,9 @@
+@use 'variables' as *;
+
+.lumora-container {
+	width: 100%;
+	max-width: $container-width;
+	margin-inline: auto;
+	padding-inline: $container-padding;
+	box-sizing: border-box;
+}

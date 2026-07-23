@@ -5,38 +5,39 @@ import {
 } from '@wordpress/block-editor';
 
 import AppearanceControl from '../../components/AppearanceControl';
+import Container from '../../components/Container';
 
 import './editor.scss';
 
-export default function Edit({
+export default function Edit( {
 	attributes,
 	setAttributes,
-}) {
+} ) {
 	const { appearance } = attributes;
 
-	const blockProps = useBlockProps({
-		className: `lumora-section lumora-section--${appearance}`,
-	});
+	const blockProps = useBlockProps( {
+		className: `lumora-section lumora-section--${ appearance }`,
+	} );
 
 	return (
 		<>
 			<InspectorControls>
 				<AppearanceControl
-					value={appearance}
-					onChange={(value) =>
-						setAttributes({
+					value={ appearance }
+					onChange={ ( value ) =>
+						setAttributes( {
 							appearance: value,
-						})
+						} )
 					}
 				/>
 			</InspectorControls>
 
-			<section {...blockProps}>
-				<div className="lumora-section__inner">
+			<section { ...blockProps }>
+				<Container>
 					<InnerBlocks
-						renderAppender={InnerBlocks.ButtonBlockAppender}
+						renderAppender={ InnerBlocks.ButtonBlockAppender }
 					/>
-				</div>
+				</Container>
 			</section>
 		</>
 	);

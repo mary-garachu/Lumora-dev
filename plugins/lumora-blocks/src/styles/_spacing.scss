@@ -1,0 +1,9 @@
+@use 'variables' as *;
+
+:root {
+	--lumora-space-xs: #{$space-xs};
+	--lumora-space-sm: #{$space-sm};
+	--lumora-space-md: #{$space-md};
+	--lumora-space-lg: #{$space-lg};
+	--lumora-space-xl: #{$space-xl};
+}

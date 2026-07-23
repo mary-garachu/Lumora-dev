@@ -1,0 +1,15 @@
+/* ==========================================
+   Lumora Colors
+========================================== */
+
+$color-light: #ffffff;
+$color-neutral: #f5f5f5;
+$color-dark: #1f2937;
+$color-brand: #2563eb;
+
+:root {
+	--lumora-color-light: #{$color-light};
+	--lumora-color-neutral: #{$color-neutral};
+	--lumora-color-dark: #{$color-dark};
+	--lumora-color-brand: #{$color-brand};
+}

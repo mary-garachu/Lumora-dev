@@ -1,3 +1,5 @@
+@use "../../styles";
+
 .wp-block-lumora-section {
 	border: 1px dashed #cfd4dc;
 	padding: 40px;
@@ -9,27 +11,4 @@
 	&:hover {
 		border-color: #6b7280;
 	}
-
-	&.lumora-section--light {
-		background: #ffffff;
-	}
-
-	&.lumora-section--neutral {
-		background: #f6f7f9;
-	}
-
-	&.lumora-section--dark {
-		background: #111827;
-		color: white;
-	}
-
-	&.lumora-section--brand {
-		background: #0f766e;
-		color: white;
-	}
-}
-
-.lumora-section__inner {
-	max-width: 1200px;
-	margin: 0 auto;
 }
